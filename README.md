@@ -41,7 +41,7 @@
 
 | 文件 | 说明 | 路径 |
 |---|---|---|
-| 官方 F.27 OZIP（`PACM00_11_F.27`） | 将 OZIP 解包为 ZIP；取其中 `boot.img`、`preloader.img` 作为修补源与 DRAM 参数 | `r15-root\firmware\`、`r15-root\firmware\f27_extracted\preloader.img` |
+| 官方 F.27 OZIP（`PACM00_11_F.27`） | 用 OPPO 的 OZIP 解密密钥 `*****` 解出 ZIP；取其中 `boot.img`、`preloader.img` 作为修补源与 DRAM 参数 | `r15-root\firmware\`、`r15-root\firmware\f27_extracted\preloader.img` |
 | A.28 固件 RAR | 备用/对照，内含 `preloader_oppo6771_17197.bin` | `r15-root\firmware\a28_extracted\` |
 | `MTK_AllInOne_DA_5.2152.bin` | 提供 `0x6771` DA 容器模板（只取头部与 region 表结构） | `r15-root\tools\da_candidates\MTK_AllInOne_DA_5.2152.bin` |
 | `package_mtk_edl-master.zip` | “刷机匣”资源包，内含 **OPLUS 版 `MT6771_DA1.bin`** 与 **Common `MT6771_DA2.bin`**（裸签名 DA） | `r15-root\tools\mtk_edl_da\` |
